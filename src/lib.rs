@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-rclone: rclone component model.
 //!
 //! Real implementation: rclone_items, events, validation, deterministic storage.
