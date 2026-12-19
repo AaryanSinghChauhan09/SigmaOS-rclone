@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rclone-maintenance
-description: Maintain SigmaOS-rclone (system): Rclone
+description: "Maintain SigmaOS-rclone (system): Rclone"
 ---
 
 # SigmaOS-rclone Maintenance & Parity Skill
