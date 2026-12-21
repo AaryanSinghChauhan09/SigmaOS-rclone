@@ -3,7 +3,7 @@ name = "SigmaOS-rclone"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-rclone — Backup component for SigmaOS."
+description = "rclone backend-dispatch wrapper - cloud storage sync CLI"
 upstream = []
 
 [contract]
