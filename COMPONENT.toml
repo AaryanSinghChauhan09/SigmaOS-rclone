@@ -7,7 +7,7 @@ description = "rclone backend-dispatch wrapper - cloud storage sync CLI"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-rclone"]
 depends_on = []
 
 [maturity]
