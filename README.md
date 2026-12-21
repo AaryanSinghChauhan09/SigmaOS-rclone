@@ -1,6 +1,6 @@
 # SigmaOS-rclone
 
-- **Description:** Rclone
+- **Description:** SigmaOS-rclone — Backup component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~568 non-empty LOC
 - **Tests:** `tests/` present
