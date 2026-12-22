@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Rclone
+- **Description:** rclone backend-dispatch wrapper - cloud storage sync CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rclone` · Version `0.1.0` · Kind `backup` · Category `Backup`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-rclone
 
-- **Description:** SigmaOS-rclone — Backup component for SigmaOS.
+- **Description:** rclone backend-dispatch wrapper - cloud storage sync CLI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~568 non-empty LOC
 - **Tests:** `tests/` present
