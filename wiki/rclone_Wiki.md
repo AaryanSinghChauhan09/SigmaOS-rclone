@@ -4,7 +4,7 @@ Rclone
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-rclone`
 - **Maturity:** Implemented
 - **Language:** rust
 
